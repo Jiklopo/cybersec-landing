@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FREEDOM TRAVEL - Цена Иллюзии</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script> <!-- Using Lucide for clean icons -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #121213;
+            color: #E8E9ED;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar for dark theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #121213;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #272727;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4EBC73;
+        }
+
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            will-change: opacity, visibility;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Gradient text for hero */
+        .text-gradient {
+            background: linear-gradient(to right, #ffffff, #9B9B9F);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#121213',
+                            card: '#1F1F21',
+                            cardHover: '#272727',
+                            accent: '#4EBC73',
+                            accentHover: '#00C57F',
+                            textMain: '#E8E9ED',
+                            textSec: '#9B9B9F',
+                        }
+                    },
+                    borderRadius: {
+                        'hero': '80px',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="antialiased">
+
+    <!-- HERO SECTION -->
+    <header
+        class="relative w-full min-h-[90vh] bg-brand-card rounded-b-[60px] md:rounded-b-[80px] flex flex-col items-center justify-center text-center px-4 overflow-hidden border-b border-white/5 fade-in-section">
+
+        <!-- Background Placeholder/Gradient -->
+        <div class="absolute inset-0 z-0 bg-gradient-to-b from-black/60 to-brand-card"></div>
+        <div
+            class="absolute inset-0 z-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center">
+        </div>
+
+        <div class="relative z-10 flex flex-col items-center max-w-4xl mx-auto space-y-8">
+            <!-- Logo area -->
+            <div class="flex items-center space-x-2 text-brand-accent mb-4">
+                <i data-lucide="shield" class="w-8 h-8"></i>
+                <span class="text-xl font-bold tracking-widest text-white">FREEDOM TRAVEL</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold uppercase tracking-tight text-white drop-shadow-lg">
+                Цена <span class="text-brand-accent">Иллюзии</span>
+            </h1>
+
+            <!-- Subheading -->
+            <p class="text-xl md:text-2xl text-brand-textSec italic font-light max-w-2xl leading-relaxed">
+                "Безопасность — это не только фаерволы. Это люди, их чувства и их уязвимости."
+            </p>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-12 animate-bounce">
+            <i data-lucide="chevron-down" class="w-8 h-8 text-white/50"></i>
+        </div>
+    </header>
+
+    <!-- STORY SECTION -->
+    <section class="py-24 px-4 bg-brand-bg relative fade-in-section">
+        <div class="max-w-2xl mx-auto space-y-12">
+
+            <!-- Image Placeholder -->
+            <div class="w-full aspect-video rounded-3xl overflow-hidden shadow-2xl bg-[#272727] relative group">
+                <img src="images/roses.webp" alt="Flowers on reception"
+                    class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+                <div
+                    class="absolute inset-0 flex items-center justify-center text-white/20 text-sm font-mono pointer-events-none">
+                    <!-- Backup placeholder text if image fails/missing, though structure requires specific image path -->
+                </div>
+            </div>
+
+            <div class="prose prose-invert prose-lg mx-auto text-brand-textMain leading-relaxed">
+                <h3 class="text-3xl md:text-4xl font-bold text-white mb-8 border-l-4 border-brand-accent pl-6">Цена
+                    Иллюзии</h3>
+
+                <p class="mb-6">
+                    Вы все знали Линду. Наш главный бухгалтер. "Железная леди" 1С, хранительница ключей и права подписи.
+                    Мы знали её как профессионала, который никогда не ошибается в цифрах.
+                </p>
+
+                <p class="mb-6">
+                    Но мало кто знал, что происходило, когда гас монитор. Дома её ждали только две кошки и тихий гул
+                    робота-пылесоса. Линда — человек с огромным сердцем, которое мучительно искало тепла. Она мечтала
+                    быть любимой так же сильно, как ответственно относилась к работе.
+                </p>
+
+                <p class="mb-6">
+                    14 февраля. На ресепшене её ждал роскошный букет. "Тайный поклонник". Открытка со стихами, которые,
+                    казалось, заглянули ей прямо в душу. И маленький QR-код: <em class="text-brand-accent">"Узнай, кто
+                        я"</em>.
+                </p>
+
+                <p class="mb-6">
+                    В тот момент в ней говорил не главный бухгалтер, а одинокая женщина, поверившая в чудо. Она достала
+                    личный телефон и просканировала код.
+                </p>
+
+                <div class="bg-brand-card p-6 rounded-2xl border-l-2 border-red-500 my-8">
+                    <p class="font-semibold text-white mb-2">Чуда не случилось. Случился взлом.</p>
+                    <p class="text-base text-brand-textSec">
+                        За QR-кодом скрывалась не романтика, а эксплойт. Злоумышленники перехватили управление
+                        телефоном, получили доступ к рабочим перепискам и через социальную инженерию проникли в
+                        корпоративную сеть. Через 4 часа наши счета были опустошены.
+                    </p>
+                </div>
+
+                <p class="mb-6">
+                    Мы потеряли деньги. Мы потеряли репутацию, которую восстанавливали месяцами. Но самое страшное — мы
+                    сломали человека. Линда хотела любви, а получила предательство, ставшее катастрофой для всех нас.
+                </p>
+
+                <p class="text-xl font-semibold text-white mt-8">
+                    Пожалуйста, помните: хакеры не знают жалости. Они бьют туда, где нам больнее всего — по нашим
+                    надеждам.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BLOCK -->
+    <section class="py-12 px-4 bg-brand-bg text-center fade-in-section">
+        <div class="max-w-4xl mx-auto">
+            <a href="#guidelines"
+                class="inline-flex items-center justify-center px-10 py-5 text-lg font-bold text-white transition-all duration-300 transform bg-brand-accent rounded-full shadow-[0_4px_20px_rgba(78,188,115,0.3)] hover:bg-brand-accentHover hover:shadow-[0_6px_30px_rgba(78,188,115,0.5)] hover:-translate-y-1">
+                КАК ЗАЩИТИТЬ СЕБЯ И КОМПАНИЮ
+                <i data-lucide="arrow-down" class="ml-2 w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- GUIDELINES SECTION -->
+    <section id="guidelines" class="py-24 px-4 bg-brand-bg min-h-screen relative fade-in-section">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-white text-center mb-16">
+                Правила, написанные <span
+                    class="text-brand-textSec line-through decoration-brand-accent decoration-2">кровью</span> слезами
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Card 1: Devices (Full Width on desktop preferred, but grid-cols-2 handles it nicely. Making it span-2 for emphasis as requested) -->
+                <div
+                    class="md:col-span-2 group bg-brand-card p-8 md:p-12 rounded-3xl hover:bg-brand-cardHover transition-colors duration-300 flex flex-col md:flex-row gap-8 items-center border border-white/5">
+                    <div
+                        class="w-full md:w-1/3 aspect-video md:aspect-square bg-[#121213] rounded-2xl overflow-hidden relative">
+                        <img src="images/treats.webp" alt="USB drives"
+                            class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1 space-y-4">
+                        <div class="flex items-center space-x-3 text-brand-accent mb-2">
+                            <i data-lucide="usb" class="w-6 h-6"></i>
+                            <span class="uppercase tracking-wider font-bold text-sm">Устройства</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-white">"Троянские кони" в реальном мире</h3>
+                        <p class="text-brand-textSec text-lg">
+                            Любое найденное устройство — это оружие. Флешка с надписью "Зарплаты", забытый планшет или
+                            кабель в переговорной могут уничтожить сеть за секунду.
+                        </p>
+                        <div class="bg-red-500/10 border border-red-500/20 p-4 rounded-xl mt-4">
+                            <p class="text-red-400 font-bold">НЕ вставлять. НЕ включать. НЕ сканировать. Несите в отдел
+                                ИБ.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: QR -->
+                <div
+                    class="group bg-brand-card p-8 rounded-3xl hover:bg-brand-cardHover transition-colors duration-300 border border-white/5 flex flex-col">
+                    <div class="w-full aspect-video bg-[#121213] rounded-2xl overflow-hidden mb-6 relative">
+                        <img src="images/qr.webp" alt="QR Code"
+                            class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">QR-код — это "Кот в мешке"</h3>
+                    <p class="text-brand-textSec mb-6 flex-grow">
+                        Вы не видите, что зашито в QR-код. Сканировать неизвестный код рабочим устройством — преступная
+                        халатность.
+                    </p>
+                    <div class="pt-4 border-t border-white/5">
+                        <p class="text-brand-accent font-medium">Любопытство удовлетворяйте только с полностью
+                            изолированных личных устройств.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Separation -->
+                <div
+                    class="group bg-brand-card p-8 rounded-3xl hover:bg-brand-cardHover transition-colors duration-300 border border-white/5 flex flex-col">
+                    <div class="w-full aspect-video bg-[#121213] rounded-2xl overflow-hidden mb-6 relative">
+                        <img src="images/security.webp" alt="Security Lock"
+                            class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Разделяй и властвуй</h3>
+                    <p class="text-brand-textSec mb-6 flex-grow">
+                        Линда пострадала, потому что личное и рабочее смешалось. Взлом личного телефона не должен давать
+                        ключи от офиса.
+                    </p>
+                    <div class="pt-4 border-t border-white/5">
+                        <p class="text-brand-accent font-medium">Везде включить 2FA. Рабочие чаты — только на защищенных
+                            устройствах.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Emotions (Full width or standard? Grid-cols-2 makes it fit nicely if we add one more or span it. Let's span it to keep balance or just keep as grid item. Prompt didn't specify span for this one, but visual balance suggests 2x2 grid below the full width one? Wait, we have 4 cards total. 
+                Card 1 is wide.
+                Card 2, 3, 4 need placement. 
+                Total 4 cards. 
+                Layout:
+                [ Card 1 (Wide) ]
+                [ Card 2 ] [ Card 3 ]
+                [ Card 4 (Wide?) ] -> or just [ Card 4 ] centered?
+                Let's make Card 4 wide as well for symmetry, or put 2,3,4 in a row? 
+                Let's stick to: Card 1 (col-span-2), Card 2, Card 3. Where does Card 4 go? 
+                Maybe:
+                Row 1: Card 1 (Span 2)
+                Row 2: Card 2, Card 3
+                Row 3: Card 4 (Span 2)?
+                
+                Let's try that for better flow. Card 4 is about Emotions, a good closer.
+                -->
+                <div
+                    class="md:col-span-2 group bg-brand-card p-8 md:p-12 rounded-3xl hover:bg-brand-cardHover transition-colors duration-300 flex flex-col md:flex-row-reverse gap-8 items-center border border-white/5">
+                    <div
+                        class="w-full md:w-1/3 aspect-video md:aspect-square bg-[#121213] rounded-2xl overflow-hidden relative">
+                        <img src="images/loneliness.webp" alt="Emotions"
+                            class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1 space-y-4">
+                        <div class="flex items-center space-x-3 text-brand-accent mb-2">
+                            <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+                            <span class="uppercase tracking-wider font-bold text-sm">Психология</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-white">Эмоции — вектор атаки</h3>
+                        <p class="text-brand-textSec text-lg">
+                            Страх, Жадность, Одиночество, Любопытство. Если письмо или подарок вызывает сильную эмоцию —
+                            это маркер атаки.
+                        </p>
+                        <div class="bg-brand-accent/10 border border-brand-accent/20 p-4 rounded-xl mt-4">
+                            <p class="text-brand-accent font-bold">Чувствуете эмоцию? Остановитесь. Выдохните. Проверьте
+                                источник.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 bg-[#0A0A0B] text-center border-t border-white/5">
+        <div class="max-w-4xl mx-auto px-4 space-y-4">
+            <i data-lucide="shield-check" class="w-8 h-8 text-brand-textSec mx-auto mb-4"></i>
+            <p class="text-brand-textMain text-lg font-medium">"Мы защищаем компанию. Вы защищаете себя. Вместе мы —
+                щит."</p>
+            <p class="text-brand-textSec text-sm mt-8 opacity-50">© 2026 FREEDOM TRAVEL. Internal Use Only.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT FOR ICONS & ANIMATIONS -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Scroll Reveal Animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target); // Reveal once
+                    }
+                });
+            }, observerOptions);
+
+            const sections = document.querySelectorAll('.fade-in-section');
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+
+</html>
